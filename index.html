@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML & CSS Tasks Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f4f4f9;
+      padding: 2rem;
+    }
+    h1 { margin-bottom: 1rem; }
+    .tasks {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      max-width: 800px;
+      margin: 2rem auto;
+    }
+    a {
+      display: block;
+      padding: 1.5rem;
+      background: #fff;
+      border-radius: 10px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s, background 0.3s;
+    }
+    a:hover {
+      transform: translateY(-5px);
+      background: #007BFF;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <h1>My HTML & CSS Mini Projects</h1>
+  <p>Select a task to view:</p>
+  <div class="tasks">
+    <a href="profile-card.html">Task 1: Profile Card</a>
+    <a href="navbar.html">Task 2: Responsive Navbar</a>
+    <a href="pricing.html">Task 3: Pricing Table</a>
+    <a href="spinner.html">Task 4: Loading Spinner</a>
+    <a href="blog.html">Task 5: Blog Page</a>
+  </div>
+</body>
+</html>

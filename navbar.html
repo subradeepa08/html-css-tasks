@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Navbar</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+    nav { background: #333; padding: 1rem; }
+    .nav-links { display: flex; justify-content: space-around; list-style: none; }
+    .nav-links a { color: #fff; text-decoration: none; padding: 0.5rem 1rem; }
+    .nav-links a:hover { background: #555; border-radius: 6px; }
+    .menu-icon { display: none; font-size: 1.8rem; color: #fff; cursor: pointer; }
+    @media (max-width: 768px) {
+      .nav-links { flex-direction: column; display: none; }
+      .nav-links.active { display: flex; }
+      .menu-icon { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <span class="menu-icon" onclick="toggleMenu()">☰</span>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
